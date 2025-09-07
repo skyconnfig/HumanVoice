@@ -1,0 +1,10 @@
+E:\VS\HumanVoice_BG\bin\Release\net8.0\publish\linux-x64\HumanVoice_Backstage.pdb
+E:\VS\HumanVoice_BG\bin\Release\net8.0\publish\linux-x64\libMicrosoft.CognitiveServices.Speech.core.so
+E:\VS\HumanVoice_BG\bin\Release\net8.0\publish\linux-x64\libMicrosoft.CognitiveServices.Speech.extension.audio.sys.so
+E:\VS\HumanVoice_BG\bin\Release\net8.0\publish\linux-x64\libMicrosoft.CognitiveServices.Speech.extension.codec.so
+E:\VS\HumanVoice_BG\bin\Release\net8.0\publish\linux-x64\libMicrosoft.CognitiveServices.Speech.extension.kws.ort.so
+E:\VS\HumanVoice_BG\bin\Release\net8.0\publish\linux-x64\libMicrosoft.CognitiveServices.Speech.extension.kws.so
+E:\VS\HumanVoice_BG\bin\Release\net8.0\publish\linux-x64\libMicrosoft.CognitiveServices.Speech.extension.lu.so
+E:\VS\HumanVoice_BG\bin\Release\net8.0\publish\linux-x64\libpal_azure_c_shared.so
+E:\VS\HumanVoice_BG\bin\Release\net8.0\publish\linux-x64\libpal_azure_c_shared_openssl3.so
+E:\VS\HumanVoice_BG\bin\Release\net8.0\publish\linux-x64\HumanVoice_Backstage

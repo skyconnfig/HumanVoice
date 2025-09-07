@@ -1,0 +1,2 @@
+E:\unity\LianCeng_Human\HumanVoice_BG\bin\Release\net8.0\publish\linux-x64\HumanVoice_Backstage.pdb
+E:\unity\LianCeng_Human\HumanVoice_BG\bin\Release\net8.0\publish\linux-x64\HumanVoice_Backstage

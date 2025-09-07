@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\daima\\LXShuman\\HumanVoice_BG\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|d:\\daima\\lxshuman\\humanvoice_bg\\communication\\socketcommunication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|solutionrelative:communication\\socketcommunication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|d:\\daima\\lxshuman\\humanvoice_bg\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|d:\\daima\\lxshuman\\humanvoice_bg\\tts\\tts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|solutionrelative:tts\\tts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|d:\\daima\\lxshuman\\humanvoice_bg\\communication\\disponsedata\\websocketclientdisponsedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|solutionrelative:communication\\disponsedata\\websocketclientdisponsedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|d:\\daima\\lxshuman\\humanvoice_bg\\llm\\llm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|solutionrelative:llm\\llm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|d:\\daima\\lxshuman\\humanvoice_bg\\llm\\guijivlm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|solutionrelative:llm\\guijivlm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|d:\\daima\\lxshuman\\humanvoice_bg\\config\\huoshanttsconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|solutionrelative:config\\huoshanttsconfig.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|d:\\daima\\lxshuman\\humanvoice_bg\\config\\llmconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|solutionrelative:config\\llmconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|d:\\daima\\lxshuman\\humanvoice_bg\\llm\\cozellm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|solutionrelative:llm\\cozellm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|d:\\daima\\lxshuman\\humanvoice_bg\\llm\\llmbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|solutionrelative:llm\\llmbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|d:\\daima\\lxshuman\\humanvoice_bg\\communication\\disponsedata\\struct\\datastructroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|solutionrelative:communication\\disponsedata\\struct\\datastructroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|d:\\daima\\lxshuman\\humanvoice_bg\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4A3E912F-205E-44F5-8BBF-01121D8363B4}|HumanVoice_Backstage.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\16268\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.21.0\\build\\Container.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SocketCommunication.cs",
+              "DocumentMoniker": "D:\\daima\\LXShuman\\HumanVoice_BG\\Communication\\SocketCommunication.cs",
+              "RelativeDocumentMoniker": "Communication\\SocketCommunication.cs",
+              "ToolTip": "D:\\daima\\LXShuman\\HumanVoice_BG\\Communication\\SocketCommunication.cs",
+              "RelativeToolTip": "Communication\\SocketCommunication.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAEwBMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T06:34:52.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LLMConfig.cs",
+              "DocumentMoniker": "D:\\daima\\LXShuman\\HumanVoice_BG\\Config\\LLMConfig.cs",
+              "RelativeDocumentMoniker": "Config\\LLMConfig.cs",
+              "ToolTip": "D:\\daima\\LXShuman\\HumanVoice_BG\\Config\\LLMConfig.cs",
+              "RelativeToolTip": "Config\\LLMConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-15T11:41:32.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GuiJiVLM.cs",
+              "DocumentMoniker": "D:\\daima\\LXShuman\\HumanVoice_BG\\LLM\\GuiJiVLM.cs",
+              "RelativeDocumentMoniker": "LLM\\GuiJiVLM.cs",
+              "ToolTip": "D:\\daima\\LXShuman\\HumanVoice_BG\\LLM\\GuiJiVLM.cs",
+              "RelativeToolTip": "LLM\\GuiJiVLM.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAA6wJkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T06:16:55.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LLM.cs",
+              "DocumentMoniker": "D:\\daima\\LXShuman\\HumanVoice_BG\\LLM\\LLM.cs",
+              "RelativeDocumentMoniker": "LLM\\LLM.cs",
+              "ToolTip": "D:\\daima\\LXShuman\\HumanVoice_BG\\LLM\\LLM.cs",
+              "RelativeToolTip": "LLM\\LLM.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAAAIMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T07:56:15.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\daima\\LXShuman\\HumanVoice_BG\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\daima\\LXShuman\\HumanVoice_BG\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABMBAAAAAAAAAAAEwC4BAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-03T05:02:22.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WebSocketClientDisponseData.cs",
+              "DocumentMoniker": "D:\\daima\\LXShuman\\HumanVoice_BG\\Communication\\DisponseData\\WebSocketClientDisponseData.cs",
+              "RelativeDocumentMoniker": "Communication\\DisponseData\\WebSocketClientDisponseData.cs",
+              "ToolTip": "D:\\daima\\LXShuman\\HumanVoice_BG\\Communication\\DisponseData\\WebSocketClientDisponseData.cs",
+              "RelativeToolTip": "Communication\\DisponseData\\WebSocketClientDisponseData.cs",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAmwNwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T13:18:15.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HuoShanTTSConfig.json",
+              "DocumentMoniker": "D:\\daima\\LXShuman\\HumanVoice_BG\\Config\\HuoShanTTSConfig.json",
+              "RelativeDocumentMoniker": "Config\\HuoShanTTSConfig.json",
+              "ToolTip": "D:\\daima\\LXShuman\\HumanVoice_BG\\Config\\HuoShanTTSConfig.json",
+              "RelativeToolTip": "Config\\HuoShanTTSConfig.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-15T11:43:59.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TTS.cs",
+              "DocumentMoniker": "D:\\daima\\LXShuman\\HumanVoice_BG\\TTS\\TTS.cs",
+              "RelativeDocumentMoniker": "TTS\\TTS.cs",
+              "ToolTip": "D:\\daima\\LXShuman\\HumanVoice_BG\\TTS\\TTS.cs",
+              "RelativeToolTip": "TTS\\TTS.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAmwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T12:47:07.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LLMBase.cs",
+              "DocumentMoniker": "D:\\daima\\LXShuman\\HumanVoice_BG\\LLM\\LLMBase.cs",
+              "RelativeDocumentMoniker": "LLM\\LLMBase.cs",
+              "ToolTip": "D:\\daima\\LXShuman\\HumanVoice_BG\\LLM\\LLMBase.cs",
+              "RelativeToolTip": "LLM\\LLMBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T13:17:54.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CozeLLM.cs",
+              "DocumentMoniker": "D:\\daima\\LXShuman\\HumanVoice_BG\\LLM\\CozeLLM.cs",
+              "RelativeDocumentMoniker": "LLM\\CozeLLM.cs",
+              "ToolTip": "D:\\daima\\LXShuman\\HumanVoice_BG\\LLM\\CozeLLM.cs",
+              "RelativeToolTip": "LLM\\CozeLLM.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAAwH8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T13:27:05.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DataStructRoot.cs",
+              "DocumentMoniker": "D:\\daima\\LXShuman\\HumanVoice_BG\\Communication\\DisponseData\\Struct\\DataStructRoot.cs",
+              "RelativeDocumentMoniker": "Communication\\DisponseData\\Struct\\DataStructRoot.cs",
+              "ToolTip": "D:\\daima\\LXShuman\\HumanVoice_BG\\Communication\\DisponseData\\Struct\\DataStructRoot.cs",
+              "RelativeToolTip": "Communication\\DisponseData\\Struct\\DataStructRoot.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAwB4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-16T14:25:00.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\daima\\LXShuman\\HumanVoice_BG\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "D:\\daima\\LXShuman\\HumanVoice_BG\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-02-03T14:07:57.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Container.targets",
+              "DocumentMoniker": "C:\\Users\\16268\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.21.0\\build\\Container.targets",
+              "ToolTip": "C:\\Users\\16268\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.21.0\\build\\Container.targets",
+              "ViewState": "AgIAAMEAAAAAAAAAAAAMwNgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-01-13T18:01:38.962Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

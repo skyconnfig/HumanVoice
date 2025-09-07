@@ -1,0 +1,12 @@
+C:\Users\LKZ\Downloads\HumanVoice_BG\bin\Release\net6.0\publish\linux-x64\HumanVoice_Backstage.pdb
+C:\Users\LKZ\Downloads\HumanVoice_BG\bin\Release\net6.0\publish\linux-x64\libmp3lame.32.dll
+C:\Users\LKZ\Downloads\HumanVoice_BG\bin\Release\net6.0\publish\linux-x64\libmp3lame.64.dll
+C:\Users\LKZ\Downloads\HumanVoice_BG\bin\Release\net6.0\publish\linux-x64\libMicrosoft.CognitiveServices.Speech.core.so
+C:\Users\LKZ\Downloads\HumanVoice_BG\bin\Release\net6.0\publish\linux-x64\libMicrosoft.CognitiveServices.Speech.extension.audio.sys.so
+C:\Users\LKZ\Downloads\HumanVoice_BG\bin\Release\net6.0\publish\linux-x64\libMicrosoft.CognitiveServices.Speech.extension.codec.so
+C:\Users\LKZ\Downloads\HumanVoice_BG\bin\Release\net6.0\publish\linux-x64\libMicrosoft.CognitiveServices.Speech.extension.kws.ort.so
+C:\Users\LKZ\Downloads\HumanVoice_BG\bin\Release\net6.0\publish\linux-x64\libMicrosoft.CognitiveServices.Speech.extension.kws.so
+C:\Users\LKZ\Downloads\HumanVoice_BG\bin\Release\net6.0\publish\linux-x64\libMicrosoft.CognitiveServices.Speech.extension.lu.so
+C:\Users\LKZ\Downloads\HumanVoice_BG\bin\Release\net6.0\publish\linux-x64\libpal_azure_c_shared.so
+C:\Users\LKZ\Downloads\HumanVoice_BG\bin\Release\net6.0\publish\linux-x64\libpal_azure_c_shared_openssl3.so
+C:\Users\LKZ\Downloads\HumanVoice_BG\bin\Release\net6.0\publish\linux-x64\HumanVoice_Backstage
